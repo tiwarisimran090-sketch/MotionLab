@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotionLab - 3D Geometry Studio</title>
+    <link rel="stylesheet" href="animation.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">MOTION<span>LAB</span></div>
+    <div class="header-info">INTERACTIVE 3D GEOMETRY STUDIO</div>
+</header>
+
+<main>
+    <section class="workspace">
+        <div class="workspace-top">
+            <span>OBJECT VIEWPORT</span>
+            <span id="modelName">WIRE GLOBE</span>
+        </div>
+
+        <div class="viewport" id="viewport">
+            <div class="scene" id="scene">
+                <div class="model" id="model"></div>
+            </div>
+            <div class="floor"></div>
+        </div>
+
+        <div class="workspace-bottom">
+            <span>DRAG TO ROTATE</span>
+            <span>3D PERSPECTIVE</span>
+        </div>
+    </section>
+
+    <aside class="settings">
+        <h2>Geometry Lab</h2>
+        <p>Configure your 3D object</p>
+
+        <div class="group">
+            <label>GEOMETRY TYPE</label>
+            <select id="shape">
+                <option value="sphere">Wireframe Globe</option>
+                <option value="cube">Solid Cube</option>
+                <option value="cylinder">Cylinder</option>
+                <option value="torus">Torus / Donut</option>
+                <option value="pyramid">Pyramid</option>
+                <option value="helix">Double Helix</option>
+                <option value="web">3D Spider Web</option>
+            </select>
+        </div>
+
+        <div class="group">
+            <label>OBJECT COLOR</label>
+            <input type="color" id="color" value="#16d9b0">
+        </div>
+
+        <div class="group">
+            <label>BACKGROUND</label>
+            <input type="color" id="background" value="#080b12">
+        </div>
+
+        <div class="group">
+            <div class="label-line">
+                <label>GEOMETRY DETAIL</label>
+                <span id="detailValue">24</span>
+            </div>
+            <input type="range" id="detail" min="8" max="48" value="24">
+        </div>
+
+        <div class="group">
+            <div class="label-line">
+                <label>OBJECT SIZE</label>
+                <span id="sizeValue">100%</span>
+            </div>
+            <input type="range" id="size" min="60" max="140" value="100">
+        </div>
+
+        <div class="group">
+            <div class="label-line">
+                <label>ROTATION SPEED</label>
+                <span id="speedValue">1</span>
+            </div>
+            <input type="range" id="speed" min="0" max="5" value="1" step="0.1">
+        </div>
+
+        <div class="group">
+            <div class="label-line">
+                <label>LIGHT INTENSITY</label>
+                <span id="lightValue">70%</span>
+            </div>
+            <input type="range" id="light" min="10" max="100" value="70">
+        </div>
+
+        <div class="group">
+            <label>RENDER MODE</label>
+            <div class="mode-buttons">
+                <button id="solidBtn" class="active">Solid</button>
+                <button id="wireBtn">Wireframe</button>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="pauseBtn">Ⅱ Pause</button>
+            <button id="resetBtn">↺ Reset View</button>
+        </div>
+
+        <div class="hint">DESIGNED IN THREE DIMENSIONS</div>
+    </aside>
+</main>
+
+<footer>HTML · CSS · JAVASCRIPT | MOTIONLAB © 2026</footer>
+
+<script src="animation.js"></script>
+</body>
+</html>
